@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة alphaquant_db للغة APL
 
 مكتبة alphaquant_db للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `alphaquant_db`.
